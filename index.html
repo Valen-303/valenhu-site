@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valen Hu — Product Designer</title>
+  <meta name="description" content="Valen Hu — product designer and MSI candidate at the University of Michigan. UX and product work, with a garage of side projects." />
+
+  <!-- Favicon (placeholder VH monogram — swap when your final mark is ready) -->
+  <link rel="icon" href="assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <!-- Fonts: a type system of its own, distinct from the three case studies -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Hanken+Grotesk:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ====================== NAV ====================== -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__brand" href="#top" aria-label="Valen Hu — home">
+        <!-- VH monogram placeholder. Inline so it inherits text color. -->
+        <svg class="monogram" viewBox="0 0 2713 1430" aria-hidden="true"><g transform="translate(46.2 1430.0) scale(1 -1)"><path d="M587.6 1430.0L587.6 1398.8L409.6 1355.1L863.8 328.4L1237.2 1356.3L1157.4 1378.1L1076.1 1399.3L1076.1 1430.0L1093.8 1430.0L1486.5 1430.0L1714.1 1430.0L1702.7 1398.6L1517.1 1356.3L1306.1 775.4L1978.8 775.4L2189.9 1356.3L2035.0 1398.5L2046.4 1430.0L2666.8 1430.0L2655.3 1398.6L2469.8 1356.3L2004.2 74.7L2158.7 31.3L2147.3 0.0L1527.0 0.0L1538.3 31.2L1724.3 74.7L1953.5 705.6L1280.8 705.6L1051.6 74.7L1206.0 31.3L1194.6 0.0L836.1 0.0L718.2 0.0L574.3 0.0L585.7 31.2L692.9 56.3L109.8 1353.1L-46.2 1398.8L-46.2 1430.0L587.6 1430.0Z" fill="currentColor"/></g></svg>
+        <span class="nav__name">Valen Hu</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#garage">Garage</a>
+        <a class="btn btn--resume" href="valen-hu-resume.pdf" download>
+          Résumé <span aria-hidden="true">↓</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ====================== HERO ====================== -->
+    <section class="hero wrap">
+      <p class="eyebrow reveal">Product Designer</p>
+
+      <h1 class="hero__title reveal" data-reveal-delay="1">
+        I design things<br />people move through.
+      </h1>
+
+      <p class="hero__sub reveal" data-reveal-delay="2">
+        Valen Hu — product designer, MSI candidate at the University of Michigan,
+        recovering architect. Below are three case studies built to be taken
+        seriously. Further down is a garage of things I made because I couldn&rsquo;t not.
+      </p>
+
+      <p class="hero__scroll reveal" data-reveal-delay="3" aria-hidden="true">
+        Selected work ↓
+      </p>
+    </section>
+
+    <!-- ====================== WORK ====================== -->
+    <section class="section wrap" id="work">
+      <div class="section__head reveal">
+        <span class="section__index">01</span>
+        <h2 class="section__title">Selected Work</h2>
+        <p class="section__note">
+          A café marketplace, a stadium app, and an AI product — each taken end to end.
+        </p>
+      </div>
+
+      <div class="cards">
+
+        <!-- Perch -->
+        <a class="card reveal" href="https://perch.valenhu.com/" target="_blank" rel="noopener">
+          <span class="card__inner">
+            <span class="card__logo">
+              <img src="assets/perch-logo.png" alt="Perch" loading="lazy" />
+            </span>
+            <span class="card__reveal">
+              <img class="card__shot" src="assets/perch-hero.png" alt="Perch case study" loading="lazy" />
+              <span class="card__caption">
+                <span class="card__tag">Marketplace · Third places</span>
+                <span class="card__name">Perch</span>
+                <span class="card__line">A two-sided marketplace for café workspaces.</span>
+                <span class="card__go">View case study →</span>
+              </span>
+            </span>
+          </span>
+        </a>
+
+        <!-- Michigan -->
+        <a class="card reveal" data-reveal-delay="1" href="https://michigan.valenhu.com/" target="_blank" rel="noopener">
+          <span class="card__inner">
+            <span class="card__logo">
+              <!-- Block M, recolored to Michigan Blue for contrast on the light card -->
+              <svg class="blockm" viewBox="0 0 80 57.21" aria-label="Michigan Football VIP">
+                <path fill="currentColor" d="M396.89,324.57l-16.37-22.39v16.29H387v16.09H356.89V318.47H363v-25h-6.11V277.36h23.68l16.32,22.54,16.31-22.54h23.69v16.08h-6.14v25h6.14v16.09H406.77V318.47h6.49V302.18Z" transform="translate(-356.89 -277.36)"/>
+              </svg>
+            </span>
+            <span class="card__reveal">
+              <img class="card__shot" src="assets/michigan-hero.png" alt="Michigan Football VIP case study" loading="lazy" />
+              <span class="card__caption">
+                <span class="card__tag">Luxury · Hospitality</span>
+                <span class="card__name">Michigan Football VIP</span>
+                <span class="card__line">An offline-first game-day app for premium suites.</span>
+                <span class="card__go">View case study →</span>
+              </span>
+            </span>
+          </span>
+        </a>
+
+        <!-- FlowPilot -->
+        <a class="card reveal" data-reveal-delay="2" href="https://flowpilot.valenhu.com/" target="_blank" rel="noopener">
+          <span class="card__inner">
+            <span class="card__logo">
+              <img src="assets/flowpilot-logo.png" alt="FlowPilot" loading="lazy" />
+            </span>
+            <span class="card__reveal">
+              <img class="card__shot" src="assets/flowpilot-hero.png" alt="FlowPilot case study" loading="lazy" />
+              <span class="card__caption">
+                <span class="card__tag">AI · Productivity SaaS</span>
+                <span class="card__name">FlowPilot</span>
+                <span class="card__line">A full product strategy for an AI-workflow tool.</span>
+                <span class="card__go">View case study →</span>
+              </span>
+            </span>
+          </span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ====================== ABOUT ====================== -->
+    <section class="section wrap" id="about">
+      <div class="section__head reveal">
+        <span class="section__index">02</span>
+        <h2 class="section__title">About</h2>
+      </div>
+
+      <div class="about reveal">
+        <div class="about__body">
+          <p>
+            I came to design through architecture — four years of it at the University
+            of Nottingham. What it gave me has lasted: a real foundation in how design
+            works, and the patience to hold a large, messy system in my head and still
+            make clear decisions inside it.
+          </p>
+          <p>
+            What it couldn&rsquo;t give me was pace. Buildings answer back in years, and
+            I need the loop to close fast enough to feel it. That mismatch is really why
+            I moved to HCI — the same instinct for how people move through something, on
+            the iteration speed of software. It wasn&rsquo;t a hard call: career,
+            temperament, and the work that actually energizes me all pointed the same way.
+          </p>
+          <p>
+            Outside of that, I&rsquo;m curious to a fault, and most of it finds its way
+            back into design. On a ride I catch myself sketching what a genuinely useful
+            cycling HUD on smart glasses would surface, and when. Watching Formula 1,
+            I&rsquo;m half in the race and half wondering why a double-wishbone setup
+            trades the way it does, or how ground effect rewards an entirely different
+            car. That habit of wandering into a field and mapping it fast — the line my
+            advisors kept circling in their references — is the engine behind the work
+            above. And now that AI has dropped the cost of building, that&rsquo;s the part
+            I find most exciting: front-end or back-end, software or hardware, HCI gives
+            me the footing to take an idea and just start. The garage is where that happens.
+          </p>
+        </div>
+
+        <aside class="about__meta">
+          <div class="meta-block">
+            <span class="meta-label">Now</span>
+            <span class="meta-value">MSI candidate, University of Michigan</span>
+            <span class="meta-sub">2025–2027</span>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Before</span>
+            <span class="meta-value">BEng Architecture, University of Nottingham</span>
+            <span class="meta-sub">2019–2023</span>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Looking for</span>
+            <span class="meta-value">Summer 2026 internships</span>
+            <span class="meta-sub">UX · Product · PM</span>
+          </div>
+          <div class="meta-block">
+            <span class="meta-label">Based in</span>
+            <span class="meta-value">Ann Arbor, Michigan</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================== GARAGE ====================== -->
+    <section class="section wrap" id="garage">
+      <div class="section__head reveal">
+        <span class="section__index">03</span>
+        <h2 class="section__title">The Garage</h2>
+        <p class="section__note">
+          The case studies are the front of the house. This is the garage — toy
+          projects, half-built tools, and things I made to scratch my own itch.
+          Intentionally unfinished; it grows when curiosity wins.
+        </p>
+      </div>
+
+      <div class="garage reveal">
+        <article class="ghost">
+          <span class="ghost__meta">Data viz · WIP</span>
+          <h3 class="ghost__title">F1 Telemetry, Visualized</h3>
+          <p class="ghost__note">Because watching the data is half the race.</p>
+        </article>
+        <article class="ghost" data-reveal-delay="1">
+          <span class="ghost__meta">Audio · Soon</span>
+          <h3 class="ghost__title">Arrange-o-matic</h3>
+          <p class="ghost__note">A scratchpad for the songs I keep half-finishing.</p>
+        </article>
+        <article class="ghost" data-reveal-delay="2">
+          <span class="ghost__meta">Utility · Soon</span>
+          <h3 class="ghost__title">Everyday Annoyance №1</h3>
+          <p class="ghost__note">The first of many small fixes for small problems.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer" id="contact">
+    <div class="wrap footer__inner">
+      <div class="footer__lead">
+        <svg class="monogram monogram--lg" viewBox="0 0 2713 1430" aria-hidden="true"><g transform="translate(46.2 1430.0) scale(1 -1)"><path d="M587.6 1430.0L587.6 1398.8L409.6 1355.1L863.8 328.4L1237.2 1356.3L1157.4 1378.1L1076.1 1399.3L1076.1 1430.0L1093.8 1430.0L1486.5 1430.0L1714.1 1430.0L1702.7 1398.6L1517.1 1356.3L1306.1 775.4L1978.8 775.4L2189.9 1356.3L2035.0 1398.5L2046.4 1430.0L2666.8 1430.0L2655.3 1398.6L2469.8 1356.3L2004.2 74.7L2158.7 31.3L2147.3 0.0L1527.0 0.0L1538.3 31.2L1724.3 74.7L1953.5 705.6L1280.8 705.6L1051.6 74.7L1206.0 31.3L1194.6 0.0L836.1 0.0L718.2 0.0L574.3 0.0L585.7 31.2L692.9 56.3L109.8 1353.1L-46.2 1398.8L-46.2 1430.0L587.6 1430.0Z" fill="currentColor"/></g></svg>
+        <p class="footer__cta">Let&rsquo;s build something that ships.</p>
+      </div>
+
+      <nav class="footer__links" aria-label="Contact">
+        <a href="mailto:yu.hu.valley@gmail.com">yu.hu.valley@gmail.com</a>
+        <a href="https://www.linkedin.com/in/valenhu" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/Valen-303" target="_blank" rel="noopener">GitHub</a>
+        <a href="valen-hu-resume.pdf" download>Résumé ↓</a>
+      </nav>
+    </div>
+
+    <div class="wrap footer__base">
+      <span>© 2026 Valen Hu</span>
+      <span>Designed &amp; built by hand — static, no frameworks.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
